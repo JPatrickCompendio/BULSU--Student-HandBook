@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="60dp"
+        android:fillViewport="true">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="24dp">
+
+            <!-- Header -->
+            <TextView
+                android:id="@+id/headerTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Create New Schedule"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/bulsu_green"
+                android:layout_marginBottom="8dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <TextView
+                android:id="@+id/headerSubtitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Add a new subject to your schedule"
+                android:textSize="16sp"
+                android:textColor="@color/dark_gray"
+                android:layout_marginBottom="24dp"
+                app:layout_constraintTop_toBottomOf="@id/headerTitle"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- Subject Name Label -->
+            <TextView
+                android:id="@+id/subjectNameLabel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Subject Name"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/bulsu_green"
+                android:layout_marginBottom="8dp"
+                app:layout_constraintTop_toBottomOf="@id/headerSubtitle"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- Subject Name -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/subjectNameLayout"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:hintEnabled="false"
+                app:boxStrokeColor="@color/bulsu_green"
+                app:boxBackgroundMode="outline"
+                app:boxBackgroundColor="@android:color/white"
+                android:layout_marginBottom="16dp"
+                app:layout_constraintTop_toBottomOf="@id/subjectNameLabel"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/subjectNameEditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:textSize="16sp"
+                    android:textColor="@color/dark_gray"
+                    android:textColorHint="@color/dark_gray" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Days of Week -->
+            <TextView
+                android:id="@+id/daysLabel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Days of Week"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/bulsu_green"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="12dp"
+                app:layout_constraintTop_toBottomOf="@id/subjectNameLayout"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <HorizontalScrollView
+                android:id="@+id/daysScrollView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:scrollbars="none"
+                android:fadeScrollbars="true"
+                android:layout_marginBottom="16dp"
+                app:layout_constraintTop_toBottomOf="@id/daysLabel"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <LinearLayout
+                    android:id="@+id/daysContainer"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipMonday"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mon"
+                    android:checkable="true"
+                    android:layout_marginEnd="4dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipTuesday"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tue"
+                    android:checkable="true"
+                    android:layout_marginEnd="4dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipWednesday"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Wed"
+                    android:checkable="true"
+                    android:layout_marginEnd="4dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipThursday"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Thu"
+                    android:checkable="true"
+                    android:layout_marginEnd="4dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipFriday"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Fri"
+                    android:checkable="true"
+                    android:layout_marginEnd="4dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipSaturday"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sat"
+                    android:checkable="true" />
+
+                </LinearLayout>
+
+            </HorizontalScrollView>
+
+            <!-- Time Label -->
+            <TextView
+                android:id="@+id/timeLabel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Time"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/bulsu_green"
+                android:layout_marginBottom="8dp"
+                app:layout_constraintTop_toBottomOf="@id/daysScrollView"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- Start Time Label -->
+            <TextView
+                android:id="@+id/startTimeLabel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Start Time"
+                android:textSize="12sp"
+                android:textColor="@color/bulsu_green"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="4dp"
+                app:layout_constraintTop_toBottomOf="@id/timeLabel"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/endTimeLabel"
+                app:layout_constraintWidth_percent="0.48" />
+
+            <!-- Start Time -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/startTimeLayout"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:hintEnabled="false"
+                app:boxStrokeColor="@color/bulsu_green"
+                app:boxBackgroundMode="outline"
+                app:boxBackgroundColor="@android:color/white"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="16dp"
+                app:layout_constraintTop_toBottomOf="@id/startTimeLabel"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/endTimeLayout"
+                app:layout_constraintWidth_percent="0.48">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/startTimeEditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="time"
+                    android:textSize="16sp"
+                    android:textColor="@color/dark_gray"
+                    android:textColorHint="@color/dark_gray" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- End Time Label -->
+            <TextView
+                android:id="@+id/endTimeLabel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="End Time"
+                android:textSize="12sp"
+                android:textColor="@color/bulsu_green"
+                android:layout_marginStart="8dp"
+                android:layout_marginBottom="4dp"
+                app:layout_constraintTop_toBottomOf="@id/timeLabel"
+                app:layout_constraintStart_toEndOf="@id/startTimeLabel"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintWidth_percent="0.48" />
+
+            <!-- End Time -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/endTimeLayout"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:hintEnabled="false"
+                app:boxStrokeColor="@color/bulsu_green"
+                app:boxBackgroundMode="outline"
+                app:boxBackgroundColor="@android:color/white"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="0dp"
+                android:layout_marginBottom="16dp"
+                app:layout_constraintTop_toBottomOf="@id/endTimeLabel"
+                app:layout_constraintStart_toEndOf="@id/startTimeLayout"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintWidth_percent="0.48">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/endTimeEditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="time"
+                    android:textSize="16sp"
+                    android:textColor="@color/dark_gray"
+                    android:textColorHint="@color/dark_gray" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- AM/PM Dropdown (Single for both times) -->
+            <LinearLayout
+                android:id="@+id/amPmContainer"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="16dp"
+                app:layout_constraintTop_toBottomOf="@id/startTimeLayout"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AM/PM"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/bulsu_green"
+                    android:layout_marginBottom="8dp" />
+
+                <Spinner
+                    android:id="@+id/amPmSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/spinner_background"
+                    android:padding="12dp"
+                    android:popupBackground="@android:color/white" />
+
+            </LinearLayout>
+
+            <!-- Teacher Label -->
+            <TextView
+                android:id="@+id/teacherLabel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Teacher Name"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/bulsu_green"
+                android:layout_marginBottom="8dp"
+                app:layout_constraintTop_toBottomOf="@id/amPmContainer"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- Teacher -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/teacherLayout"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:hintEnabled="false"
+                app:boxStrokeColor="@color/bulsu_green"
+                app:boxBackgroundMode="outline"
+                app:boxBackgroundColor="@android:color/white"
+                android:layout_marginBottom="16dp"
+                app:layout_constraintTop_toBottomOf="@id/teacherLabel"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/teacherEditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textPersonName"
+                    android:textSize="16sp"
+                    android:textColor="@color/dark_gray"
+                    android:textColorHint="@color/dark_gray" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Room Label -->
+            <TextView
+                android:id="@+id/roomLabel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Room Number"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/bulsu_green"
+                android:layout_marginBottom="8dp"
+                app:layout_constraintTop_toBottomOf="@id/teacherLayout"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- Room -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/roomLayout"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:hintEnabled="false"
+                app:boxStrokeColor="@color/bulsu_green"
+                app:boxBackgroundMode="outline"
+                app:boxBackgroundColor="@android:color/white"
+                android:layout_marginBottom="24dp"
+                app:layout_constraintTop_toBottomOf="@id/roomLabel"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/roomEditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:textSize="16sp"
+                    android:textColor="@color/dark_gray"
+                    android:textColorHint="@color/dark_gray" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Action Buttons -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/saveScheduleButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Save Schedule"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/bulsu_green"
+                android:elevation="4dp"
+                android:paddingTop="16dp"
+                android:paddingBottom="16dp"
+                app:cornerRadius="12dp"
+                android:layout_marginBottom="12dp"
+                app:layout_constraintTop_toBottomOf="@id/roomLayout"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/viewScheduleButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="View My Schedule"
+                android:textColor="@color/bulsu_green"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="@android:color/white"
+                app:strokeColor="@color/bulsu_green"
+                app:strokeWidth="2dp"
+                app:cornerRadius="12dp"
+                android:paddingTop="16dp"
+                android:paddingBottom="16dp"
+                android:elevation="2dp"
+                app:layout_constraintTop_toBottomOf="@id/saveScheduleButton"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom">
+        <include layout="@layout/bottom_navigation_bar" />
+    </FrameLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+

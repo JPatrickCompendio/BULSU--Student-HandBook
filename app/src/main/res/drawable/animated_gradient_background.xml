@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="45"
+                android:startColor="#FF4CAF50"
+                android:centerColor="#FF8BC34A"
+                android:endColor="#FFCDDC39"
+                android:type="linear" />
+            <corners android:radius="16dp" />
+        </shape>
+    </aapt:attr>
+</animated-vector>
+

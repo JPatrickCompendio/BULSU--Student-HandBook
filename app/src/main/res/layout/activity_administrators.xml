@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nestedScrollView2"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:paddingBottom="60dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="0dp"
+            android:paddingTop="24dp"
+            android:paddingEnd="0dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                android:id="@+id/titleTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="20dp"
+                android:gravity="center"
+                android:text="Administrators, Faculty and Non-teaching Staff"
+                android:textColor="@color/bulsu_green"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@+id/accordion1"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- Accordion Item 1: College of Information Technology and Engineering -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/accordion1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="2dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/titleTextView">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- Accordion Header Button -->
+                    <LinearLayout
+                        android:id="@+id/accordion1Header"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:background="@color/bulsu_green"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:foreground="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:minHeight="56dp"
+                        android:orientation="horizontal"
+                        android:paddingStart="16dp"
+                        android:paddingTop="12dp"
+                        android:paddingEnd="16dp"
+                        android:paddingBottom="12dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="40dp"
+                            android:layout_weight="1"
+                            android:text="College of Information Technology and Engineering"
+                            android:textColor="@android:color/white"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <ImageView
+                            android:id="@+id/accordion1Arrow"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:rotation="-90"
+                            android:src="@android:drawable/arrow_down_float"
+                            app:tint="@android:color/white" />
+
+                    </LinearLayout>
+
+                    <!-- Accordion Content (Initially Hidden) -->
+                    <LinearLayout
+                        android:id="@+id/accordion1Content"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/white"
+                        android:orientation="vertical"
+                        android:padding="16dp"
+                        android:visibility="gone">
+
+                        <TextView
+                            android:id="@+id/accordion1ContentText"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:lineSpacingExtra="4dp"
+                            android:text="BS - Information Technology\n\n1. Agustin, Michael Angelo\n2. Boton, Ma. Cristina\n3. Buning-Cruz, Jocelle\n4. Concepcion, Anthony\n5. Dalisaymo, Lyn\n6. De Leon, Jennilyn\n7. De Leon, Vranndawn\n8. Dela Cruz, Teresita\n9. Hipolito, Jonathan\n10. Malang, Bernandino\n11. Pabustan, Rommel\n12. Ragos, Ryan\n13. Reyes, Albert Jason\n14. Romero, Romelsa\n15. Tadeo, Carlo\n16. Villanueva, Alaina Thea\n\nBS - Computer Engineering\n\n1. Mallari, Luis\n2. Gonzales, Raevinor\n3. Ollero, Wendy\n\nBS - Industrial Engineering\n\n1. Asibuque, Lucky Gem\n2. Ocampo, Jose Ravenal\n3. Robles, Remen\n4. Santos, Arnold\n\nGeneral Academic Subjects\n\n1. Bongga, Cristy Joy\n2. Bonifacio, Esguerra\n3. Meneses, Jeramae\n4. Orogan, Joshua\n5. Reyes, Julius\n6. Santos, Nestor\n7. Sarmiento, Donnabelle\n8. Valencia, Paula Jeaneth"
+                            android:textColor="@color/dark_gray"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Accordion Item 2: College of Industrial Technology -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/accordion2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="2dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/accordion1">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/accordion2Header"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:background="@color/bulsu_green"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:foreground="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:minHeight="56dp"
+                        android:orientation="horizontal"
+                        android:paddingStart="16dp"
+                        android:paddingTop="12dp"
+                        android:paddingEnd="16dp"
+                        android:paddingBottom="12dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="College of Industrial Technology"
+                            android:textColor="@android:color/white"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <ImageView
+                            android:id="@+id/accordion2Arrow"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:rotation="-90"
+                            android:src="@android:drawable/arrow_down_float"
+                            app:tint="@android:color/white" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/accordion2Content"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/white"
+                        android:orientation="vertical"
+                        android:padding="16dp"
+                        android:visibility="gone">
+
+                        <TextView
+                            android:id="@+id/accordion2ContentText"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:lineSpacingExtra="4dp"
+                            android:text="BIT Automotive\n\n1. Aguinaldo Enrico\n2. Dionisio, Romualdo\n3. Estrella, John Tristan\n4. Flore, Honorato Jr.\n5. Ignacio, Romar\n6. Javier, Cenon\n7. Terrado, Arvin\n\nBIT - Foods\n\n1. Bautista, Erwin John\n2. Lazaro, John Marco\n3. Ramos, John Paul\n4. Reyes, Jean\n\nBIT Comp. Tech\n\n1. Baroga, Vivian\n2. Dimla, Ponciano\n\nBIT - Drafting\n\n1. Cruz, Reynaldo\n2. Marquez, Florante\n3. Marquez, Ramon\n4. Ong, Mario\n5. Santos, Angelica\n6. Santos, Arnedo\n\nBIT Electrical\n\n1. Santos, Feliciano\n\nBIT Electronics\n\n1. Ortega, Simon Peter\n\nGeneral Academic Subjects\n\n1. Bermudez, Prudencia\n2. Espinola, Katrina Ann\n3. Jose, John Erick\n4. Loberiano, Edward\n5. Marquez, Jan Michael\n6. Marquez, Lenicho\n7. Santiago, Elizabeth\n8. Vigonte, Florinda"
+                            android:textColor="@color/dark_gray"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Accordion Item 3: College of Education -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/accordion3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="2dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/accordion2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/accordion3Header"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:background="@color/bulsu_green"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:foreground="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:minHeight="56dp"
+                        android:orientation="horizontal"
+                        android:paddingStart="16dp"
+                        android:paddingTop="12dp"
+                        android:paddingEnd="16dp"
+                        android:paddingBottom="12dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="College of Education"
+                            android:textColor="@android:color/white"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <ImageView
+                            android:id="@+id/accordion3Arrow"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:rotation="-90"
+                            android:src="@android:drawable/arrow_down_float"
+                            app:tint="@android:color/white" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/accordion3Content"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/white"
+                        android:orientation="vertical"
+                        android:padding="16dp"
+                        android:visibility="gone">
+
+                        <TextView
+                            android:id="@+id/accordion3ContentText"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:lineSpacingExtra="4dp"
+                            android:text="BEED\n\n1. Bartolome, Joseph\n2. Santos, Ann Bernadette\n\nBSED- English\n\n1. Adriano, Ma. Nina\n2. Estrella, Edwin\n3. Franco, Noel\n4. Ruiz, Cheryl\n5. Torres, Ken Robin\n6. Valera, Allen\n\nBSED -Math\n\n1. De Vera Joana\n2. Garcia, Ciriaco\n3. Inocencio, Marilyn\n4. Umoquit, Rexella\n\nBSED - Science\n\n1. De Regla, Editha\n2. Duay, Butch Stephen\n3. Enriquez, Mary Celine\n4. Salvador, Joseph\n\nBSED - Social Studies\n\n1. Mangalile, Eduardo\n2. Tayao, Rodel\n\nBTVTED\n\n1. De Leon, Marilyn\n2. Ventura, Charry Jane\n\nBTLED\n\n1. Dela Cruz, Rea\n2. Lazaro, Amor\n3. Marcelo, Joseph Bernard\n\nBPED\n\n1. Cristobal, Craig\n2. Gruz, Gladys\n\nGeneral &amp; Professional Academics Subjects\n\n1. Coronel, Crozette\n2. De Guzman, Noel\n3. De Jesus, Enrique\n4. Dy, Gaudencio\n5. Espinosa, Juan Miguel\n6. Mendoza, Princess Rose\n7. Navarro, Ricky\n8. Polintan, Romnick\n9. Sagum, Reynaldo\n10. Santos, Albert\n11. Santos, Paul Monching\n12. Tabilin, Percival"
+                            android:textColor="@color/dark_gray"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Accordion Item 4: College of Business Administration -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/accordion4"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="2dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/accordion3">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/accordion4Content"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/white"
+                        android:orientation="vertical"
+                        android:padding="16dp"
+                        android:visibility="gone">
+
+                        <TextView
+                            android:id="@+id/accordion4ContentText"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:lineSpacingExtra="4dp"
+                            android:text="BSBA - Financial Management\n\n1. Espino, Laurence\n2. Reclusado, Araceli\n3. Tomas, Ma. Antonette\n\nBSBA - Marketing Management\n\n1. Cao, Al Epifanio\n2. Cruz, Romnick\n3. Lumague, Erus\n4. Tongco, Juanito\n5. Valenzuela, Alberto\n\nBS - Entrepreneurship\n\n1. Eugenio, Susan\n\nBSBA Marketing &amp; Financial Management, and BS Entrepreneurship\n\n1. Alayon, Victor\n2. Espiritu, Cindi\n3. Mendoza, Catalino\n4. Ofiaza Rolando\n5. Paulino, Marygold\n6. Pleno, Allan\n7. Roxas, Aloja Crisandra\n8. Sarrondo, Maria Celia\n9. Tadeo, Fernando\n\nGeneral Academic Subjects\n\n1. Bautista Ezekiel\n2. Estarez, Patricia Jane\n3. Fidel, Marissa\n4. Mamucod, Malu\n5. Ramos, Dannicka\n6. Sarmiento, Gina\n7. Sierto, Maricel\n8. Tuazon, Christian"
+                            android:textColor="@color/dark_gray"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/accordion4Header"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:background="@color/bulsu_green"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:foreground="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:minHeight="56dp"
+                        android:orientation="horizontal"
+                        android:paddingStart="16dp"
+                        android:paddingTop="12dp"
+                        android:paddingEnd="16dp"
+                        android:paddingBottom="12dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="College of Business Administration"
+                            android:textColor="@android:color/white"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <ImageView
+                            android:id="@+id/accordion4Arrow"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:rotation="-90"
+                            android:src="@android:drawable/arrow_down_float"
+                            app:tint="@android:color/white" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom">
+        <include layout="@layout/bottom_navigation_bar" />
+    </FrameLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
